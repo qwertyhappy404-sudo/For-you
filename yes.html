@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>You Said Yes ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #ffb6c1, #ffc0cb);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+    overflow: hidden;
+}
+
+#message-box {
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 10px 40px rgba(255, 105, 180, 0.3);
+    max-width: 90%;
+}
+
+h1 {
+    color: #ff1493;
+}
+
+p {
+    font-size: 1.3rem;
+    color: #555;
+    margin-top: 15px;
+}
+
+/* Floating Hearts */
+.heart {
+    position: absolute;
+    top: -10px;
+    font-size: 20px;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div id="message-box">
+    <h1>She Said YES 🥹💖</h1>
+    <p>
+        I promise to always care for you,<br>
+        respect you, and make you smile every single day ✨<br><br>
+        You mean the world to me ❤️<br>
+        I love u soo very much rasmalai🥹💖<br>
+    </p>
+</div>
+
+<script>
+function createHearts() {
+    setInterval(() => {
+        const heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerHTML = "💗";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = (Math.random() * 4 + 3) + "s";
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 7000);
+    }, 400);
+}
+
+createHearts();
+</script>
+
+</body>
+</html>
